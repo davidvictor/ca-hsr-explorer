@@ -59,6 +59,33 @@ const EVENTS = [
   { year: 2025, type: 'delay', title: 'IOS service date pushed to early 2030s',
     detail: 'Business plan updates and independent reviews indicate Merced–Bakersfield revenue service is unlikely before 2030–2033.' },
 
+  { year: 2025, type: 'fund', title: 'Federal $4.2B termination',
+    detail: 'Transportation Secretary Sean Duffy terminates ~$4.2B in remaining federal commitments (July 2025) after FRA concludes CHSRA will not meet its 2033 Merced–Bakersfield commitment.' },
+
+  { year: 2025, type: 'milestone', title: 'Track & systems RFP issued',
+    detail: 'CHSRA Board opens the Track & Systems RFP for the entire Central Valley IOS (Merced extension to downtown Bakersfield) on November 26, 2025. Proposals due March 2, 2026.',
+    mapLoc: [36.30, -119.50] },
+
+  { year: 2025, type: 'political', title: 'State drops federal-rescission lawsuit; pivots to state-only funding',
+    detail: 'December 2025: State drops its legal challenge to the federal rescission and commits to delivering the IOS without a federal partner. Cap-and-Trade reauthorization prioritizes $1B/year for HSR ahead of other uses.' },
+
+  { year: 2026, type: 'fund', title: 'Congress permanently rescinds $929M',
+    detail: 'February 2026: Consolidated Appropriations Act 2026 permanently cancels the $929M ARRA grant that had been restored under the prior administration.' },
+
+  { year: 2026, type: 'milestone', title: 'Track installation announced',
+    detail: 'February 3, 2026: Governor Newsom announces track installation will begin in 2026 — major milestone following completion of the 150-acre Southern Railhead facility (storage/staging hub for track materials).',
+    mapLoc: [35.40, -119.05] },
+
+  { year: 2026, type: 'fund', title: 'Draft 2026 Business Plan issued',
+    detail: 'February 28, 2026: Draft Plan reduces Phase 1 estimate by $1.7B to $126.2B via scope streamlining. Board adoption planned for June 1, 2026.' },
+
+  { year: 2026, type: 'milestone', title: '~80 miles of IOS guideway complete',
+    detail: 'April 2026: ~80 miles (67%) of contiguous IOS guideway declared complete and ready for track-laying. 58 civil structures complete, 30 underway, 4 not yet started.',
+    mapLoc: [36.10, -119.50] },
+
+  { year: 2026, type: 'milestone', title: 'End-of-2026 target: guideway complete',
+    detail: 'CHSRA targets completion of Merced–Bakersfield guideway construction by end of 2026, followed by track installation.' },
+
   { year: 2030, type: 'milestone', title: 'Projected IOS service start (planning target)',
-    detail: 'Per 2023–2024 business plans, Merced–Bakersfield service is targeted to commence in the early 2030s, subject to funding.' }
+    detail: 'Per 2026 Draft Business Plan, Merced–Bakersfield service remains targeted for the early 2030s, now under state-only funding.' }
 ];

@@ -100,10 +100,11 @@ const SEGMENTS = [
       { year: 2008, status: 'planned' },
       { year: 2020, status: 'environmental', note: 'EIR/EIS certified.' },
       { year: 2024, status: 'design', note: 'Design advanced as part of Merced–Bakersfield IOS scope.' },
-      { year: 2031, status: 'operational', note: 'Projected IOS service commencement (per business plan; subject to funding).' }
+      { year: 2026, status: 'design', note: 'Final design active; funded under state-only path after federal rescission.' },
+      { year: 2031, status: 'operational', note: 'Projected IOS service commencement (per Draft 2026 Business Plan; subject to state funding).' }
     ],
-    description: 'Northern extension required to bring the Initial Operating Segment into Merced. Included in the $3.07B federal Federal-State Partnership grant scope (2023).',
-    funding: 'Funded within the 2023 Federal-State Partnership $3.07B grant award.'
+    description: 'Northern extension required to bring the Initial Operating Segment into Merced. Originally included in the 2023 $3.07B federal Federal-State Partnership grant scope; funding was terminated in July 2025 and the state is now delivering it via Cap-and-Trade priority funding.',
+    funding: 'Originally federal ($3.07B FSP grant 2023); now state-only via Cap-and-Trade $1B/yr priority allocation (2025).'
   },
 
   {
@@ -124,6 +125,7 @@ const SEGMENTS = [
       { year: 2015, status: 'construction', note: 'Official groundbreaking ceremony in Fresno (January 6, 2015).' },
       { year: 2017, status: 'construction', note: 'Fresno River Viaduct completed — first finished HSR structure.' },
       { year: 2024, status: 'construction', note: 'Major structures substantially complete (~93%).' },
+      { year: 2026, status: 'construction', note: 'Guideway essentially complete; ready for track-laying. Part of the ~80 mi (67%) of IOS guideway declared ready in April 2026.' },
       { year: 2031, status: 'operational', note: 'Projected IOS service commencement.' }
     ],
     description: 'First construction package. Includes the Fresno River Viaduct, San Joaquin River Viaduct, and multiple grade separations.',
@@ -149,6 +151,7 @@ const SEGMENTS = [
       { year: 2015, status: 'design', note: 'Design-build contract awarded to Dragados/Flatiron.' },
       { year: 2017, status: 'construction', note: 'Heavy construction commenced.' },
       { year: 2024, status: 'construction', note: '~75% complete; multiple viaducts and grade separations active.' },
+      { year: 2026, status: 'construction', note: 'Continuous guideway progressing toward end-of-2026 completion target across Madera/Fresno/Kings/Tulare counties.' },
       { year: 2031, status: 'operational', note: 'Projected IOS service commencement.' }
     ],
     description: 'Largest construction package by length. Includes 36 grade separations and the Kings/Tulare regional station site (between Hanford and Visalia).',
@@ -172,6 +175,7 @@ const SEGMENTS = [
       { year: 2016, status: 'design', note: 'Design-build contract awarded to California Rail Builders.' },
       { year: 2017, status: 'construction' },
       { year: 2023, status: 'construction', note: '~95% complete.' },
+      { year: 2026, status: 'construction', note: 'Guideway and Wasco Viaduct complete; awaiting track-laying.' },
       { year: 2031, status: 'operational', note: 'Projected IOS service commencement.' }
     ],
     description: 'Includes the Wasco Viaduct and approaches to Bakersfield. Substantially complete pending final grading and track-bed work.',

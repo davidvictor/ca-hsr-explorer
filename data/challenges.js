@@ -40,5 +40,9 @@ const CHALLENGES = [
 
   { id: 'caltrainelec', name: 'Caltrain Electrification',
     lat: 37.4419, lng: -122.1430, category: 'enabler',
-    detail: 'Electrified Caltrain corridor between SF and San Jose. Completed 2024 as the prerequisite for HSR blended operation.' }
+    detail: 'Electrified Caltrain corridor between SF and San Jose. Completed 2024 as the prerequisite for HSR blended operation.' },
+
+  { id: 'southrailhead', name: 'Southern Railhead Facility',
+    lat: 35.45, lng: -119.07, category: 'enabler',
+    detail: '150-acre receiving and staging hub for track and systems materials, completed early 2026 ahead of track installation. Enables the 2026 track-laying start.' }
 ];

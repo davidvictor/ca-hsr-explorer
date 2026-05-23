@@ -25,7 +25,7 @@
 
   // ── State ────────────────────────────────────────────
   const state = {
-    year: 2025,
+    year: 2026,
     layers: {
       route: true,
       stations: true,
