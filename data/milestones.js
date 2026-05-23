@@ -1,0 +1,64 @@
+// Project events — political, funding, construction milestones, delays.
+//
+// type: political | fund | milestone | delay
+// mapLoc (optional): [lat, lng] — if present, the event is plotted on the
+//   map when the "Milestones" layer is on.
+
+const EVENTS = [
+  { year: 1996, type: 'political', title: 'California High-Speed Rail Authority created',
+    detail: 'AB 1420 establishes the CHSRA to plan and develop a statewide high-speed rail system.' },
+
+  { year: 2005, type: 'milestone', title: 'Statewide Program EIR/EIS certified',
+    detail: 'First system-level environmental document covering SF–LA alignment alternatives.' },
+
+  { year: 2008, type: 'fund', title: 'Proposition 1A passes (52.7%)',
+    detail: '$9.95B general-obligation bond authorized to fund the system, with statutory conditions on matching funds, ridership, and operating subsidy.' },
+
+  { year: 2010, type: 'fund', title: 'Federal ARRA stimulus award',
+    detail: '$2.25B awarded via the American Recovery and Reinvestment Act, plus additional FRA grants — ~$3.5B in federal commitments total.' },
+
+  { year: 2011, type: 'political', title: 'Central Valley chosen as starting point',
+    detail: 'Authority elects to begin construction in the Central Valley, in part to retain federal grants tied to a 2017 obligation deadline.' },
+
+  { year: 2012, type: 'political', title: 'Blended Plan and revised business plan',
+    detail: 'Project cost revised to $68B from $98B by adopting a "blended" approach: HSR shares existing Caltrain/Metrolink corridors near terminals.' },
+
+  { year: 2015, type: 'milestone', title: 'Groundbreaking in Fresno',
+    detail: 'Ceremonial start of construction on Construction Package 1 (Madera–Fresno) on January 6, 2015.',
+    mapLoc: [36.7378, -119.7871] },
+
+  { year: 2017, type: 'milestone', title: 'CP 2-3 and CP 4 construction commences',
+    detail: 'Heavy construction begins across the bulk of the Central Valley alignment. Fresno River Viaduct completed.',
+    mapLoc: [35.85, -119.30] },
+
+  { year: 2019, type: 'political', title: 'Newsom State of the State address',
+    detail: 'Governor Newsom announces focus on completing the Merced–Bakersfield IOS first, rather than the full SF–LA Phase 1 in one push.' },
+
+  { year: 2019, type: 'fund', title: 'Federal grant termination',
+    detail: 'Trump administration terminates a $929M federal grant in May 2019, citing project delays and concerns about meeting grant conditions.' },
+
+  { year: 2020, type: 'milestone', title: 'Bakersfield F Street station site adopted',
+    detail: 'CHSRA shifts the Bakersfield station from the original Truxtun Ave alignment to the F Street downtown site.' },
+
+  { year: 2021, type: 'fund', title: 'Federal grant restored',
+    detail: 'Biden administration restores the $929M ARRA grant in June 2021, recommitting federal support.' },
+
+  { year: 2022, type: 'milestone', title: 'Northern Phase 1 EIR/EIS certifications',
+    detail: 'San Jose–Merced and Bakersfield–Palmdale Final EIR/EIS documents reach certification, clearing major segments for design and construction phases.' },
+
+  { year: 2023, type: 'fund', title: 'Federal-State Partnership grant',
+    detail: '$3.07B awarded December 2023 under the Bipartisan Infrastructure Law to advance the Merced–Bakersfield IOS scope.' },
+
+  { year: 2024, type: 'milestone', title: 'Track and systems contract advances',
+    detail: 'RFPs for trainsets and track/systems delivery progress, targeting an early-2030s IOS service start.',
+    mapLoc: [36.50, -119.50] },
+
+  { year: 2025, type: 'political', title: 'Federal funding compliance review',
+    detail: 'New federal administration opens a compliance investigation into prior grants; ~$4B in committed federal funds reported at risk.' },
+
+  { year: 2025, type: 'delay', title: 'IOS service date pushed to early 2030s',
+    detail: 'Business plan updates and independent reviews indicate Merced–Bakersfield revenue service is unlikely before 2030–2033.' },
+
+  { year: 2030, type: 'milestone', title: 'Projected IOS service start (planning target)',
+    detail: 'Per 2023–2024 business plans, Merced–Bakersfield service is targeted to commence in the early 2030s, subject to funding.' }
+];
